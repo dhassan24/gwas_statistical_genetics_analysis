@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Large GWAS and reference data
+*.sumstats
+*.sumstats.gz
+*.vcf
+*.vcf.gz
+*.bed
+*.bim
+*.fam
+*.bgen
+*.pgen
+*.pvar
+*.psam
+
+# Temporary files
+*.log
+*.tmp
+
+# Secrets
+.env
